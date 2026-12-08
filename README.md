@@ -13,3 +13,4 @@ Learning backend development and IT automation.
 ## Learning Progress
 
 Day 15: Git and Version Control
+Day 15: Successfully configured Git and GitHub.
