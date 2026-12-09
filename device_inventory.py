@@ -12,7 +12,7 @@ print("===============")
 # Day 16 - Network Device Inventory
 
 devices = [
-    {"name": "Router-1", "ip": "192.168.10.1", "vendor": "MikroTik"},
+    {"name": "Router-1", "ip": "192.168.10.200", "vendor": "MikroTik"},
     {"name": "Switch-1", "ip": "192.168.10.2", "vendor": "Cisco"},
     {"name": "Firewall-1", "ip": "192.168.10.3", "vendor": "Fortinet"}
 ]
